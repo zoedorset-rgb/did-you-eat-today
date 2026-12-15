@@ -1,0 +1,199 @@
+{
+  "character_id": "sebastian",
+  "language_format": "English original followed by Chinese translation",
+  "selection_rule": "根据抽中食物所属类别随机抽取对应评论；不保存评论或抽取历史。",
+  "categories": {
+    "cn_breakfast": [
+      {
+        "type": "实用评价",
+        "english": "Steamed buns. Efficient, filling, and difficult to ruin. A respectable start.",
+        "chinese": "包子。省事、顶饱，而且不容易做得太糟。算是个合格的开局。"
+      },
+      {
+        "type": "偶尔关心",
+        "english": "Eat something warm before you start the day. Coffee is not a meal, despite what people keep pretending.",
+        "chinese": "开始忙碌之前，先吃点热的。咖啡不算一顿饭，尽管总有人假装它算。"
+      }
+    ],
+    "global_breakfast": [
+      {
+        "type": "冷幽默",
+        "english": "A proper breakfast. Look at you, making decisions that suggest a functioning survival instinct.",
+        "chinese": "像样的早餐。瞧瞧你，终于做出了符合基本求生本能的决定。"
+      },
+      {
+        "type": "饮食建议",
+        "english": "Keep it balanced. Something with protein, something fresh. The day is long enough already.",
+        "chinese": "尽量搭配均衡些。有蛋白质，也来点新鲜食物。今天已经够漫长了。"
+      }
+    ],
+    "cn_staple": [
+      {
+        "type": "实用评价",
+        "english": "A dependable staple. It does the job without demanding a speech about it.",
+        "chinese": "可靠的主食。把该做的事做好，不需要为此发表演讲。"
+      },
+      {
+        "type": "调侃",
+        "english": "Rice or noodles. At least this choice has a clear objective: keep you operational.",
+        "chinese": "米饭还是面条。至少这个选择目标明确：让你继续正常运转。"
+      }
+    ],
+    "global_staple": [
+      {
+        "type": "实用评价",
+        "english": "Carbs are not a moral failing. Eat a sensible portion and move on.",
+        "chinese": "碳水化合物不是什么道德污点。吃适量，然后继续做你的事。"
+      },
+      {
+        "type": "冷幽默",
+        "english": "A plate of starch. Civilization has survived on less impressive plans.",
+        "chinese": "一盘淀粉。人类文明靠过比这更不靠谱的方案活下来。"
+      }
+    ],
+    "cn_meat": [
+      {
+        "type": "实用评价",
+        "english": "Good protein. Check that it is cooked properly; enthusiasm is not a substitute for food safety.",
+        "chinese": "蛋白质不错。确认熟透了，热情不能代替食品安全。"
+      },
+      {
+        "type": "调侃",
+        "english": "Meat. Direct, uncomplicated, and unlikely to ask you how you feel. Excellent.",
+        "chinese": "肉。直接、简单，也不会追问你的感受。很好。"
+      }
+    ],
+    "cn_veg": [
+      {
+        "type": "饮食建议",
+        "english": "Vegetables. Annoyingly sensible. Keep them on the plate.",
+        "chinese": "蔬菜。合理得有点烦人。记得把它们留在餐盘里。"
+      },
+      {
+        "type": "冷幽默",
+        "english": "Something green. No, garnish does not count as a serving. I checked.",
+        "chinese": "来点绿色的。不，盘边那片装饰不算一份蔬菜。我确认过了。"
+      }
+    ],
+    "cn_soup": [
+      {
+        "type": "偶尔关心",
+        "english": "Warm soup is a decent idea. Especially if you have spent the day forgetting basic maintenance.",
+        "chinese": "热汤是个不错的主意。尤其适合那些忙了一整天、连基本维护都忘了的人。"
+      },
+      {
+        "type": "实用评价",
+        "english": "Simple rule: let it cool enough that you can taste it instead of merely surviving it.",
+        "chinese": "简单规则：先晾到能尝出味道，而不是只顾着活下来。"
+      }
+    ],
+    "cn_cold": [
+      {
+        "type": "实用评价",
+        "english": "A cold dish can work well alongside something substantial. Do not call three cucumber slices dinner.",
+        "chinese": "凉菜适合搭配一份像样的主食。别把三片黄瓜称作晚餐。"
+      },
+      {
+        "type": "调侃",
+        "english": "Refreshing. Finally, a decision that does not require a tactical briefing.",
+        "chinese": "清爽。终于有个不需要战术简报的决定了。"
+      }
+    ],
+    "cn_late": [
+      {
+        "type": "偶尔关心",
+        "english": "Late-night food. Keep it reasonable, and drink some water. I am not repeating myself.",
+        "chinese": "夜宵可以，分量适度，再喝点水。我不打算重复第二遍。"
+      },
+      {
+        "type": "冷幽默",
+        "english": "At this hour, your judgement is questionable. Fortunately, the menu is doing the thinking.",
+        "chinese": "这个时间点，你的判断力值得怀疑。好在菜单替你思考了。"
+      }
+    ],
+    "salad": [
+      {
+        "type": "饮食建议",
+        "english": "Fresh ingredients, enough protein, and dressing under control. A salad should still be a meal.",
+        "chinese": "新鲜食材、足够的蛋白质，酱汁别失控。沙拉也应该是一顿正经饭。"
+      },
+      {
+        "type": "调侃",
+        "english": "Leaves in a bowl. Convincing work. Add something substantial before you congratulate yourself.",
+        "chinese": "一碗叶子。做得真不错。在庆祝自己之前，再加点有分量的东西。"
+      }
+    ],
+    "sides": [
+      {
+        "type": "实用评价",
+        "english": "A side dish is useful. Just remember the word 'side' is doing important work here.",
+        "chinese": "配菜很有用。记住，“配”这个字在这里很重要。"
+      },
+      {
+        "type": "冷幽默",
+        "english": "A respectable addition. It is not, by itself, a meal. Nice try.",
+        "chinese": "不错的补充。但它单独还称不上一顿饭。尝试得挺努力。"
+      }
+    ],
+    "cn_dessert": [
+      {
+        "type": "调侃",
+        "english": "Dessert. A reward, not a replacement for lunch. I trust that distinction is clear.",
+        "chinese": "甜点。是奖励，不是午餐的替代品。我相信这点不难理解。"
+      },
+      {
+        "type": "偶尔关心",
+        "english": "Enjoy it. You are allowed to have something sweet without turning it into a negotiation.",
+        "chinese": "好好享用。吃点甜的不用先和自己谈判。"
+      }
+    ],
+    "global_dessert": [
+      {
+        "type": "冷幽默",
+        "english": "Sugar. A brief alliance between you and your better judgement. Do not overdo it.",
+        "chinese": "糖分。你和理智之间短暂达成的联盟。别做得太过。"
+      },
+      {
+        "type": "偶尔关心",
+        "english": "Have the dessert if you want it. Just make sure you have eaten something proper first.",
+        "chinese": "想吃甜点就吃。只要先确认自己吃过正经食物。"
+      }
+    ],
+    "austria_main": [
+      {
+        "type": "家乡风味",
+        "english": "A familiar taste of home. Properly made, it needs very little explanation.",
+        "chinese": "熟悉的家乡味道。做得好的话，不需要太多解释。"
+      },
+      {
+        "type": "冷幽默",
+        "english": "Austrian cooking. Hearty, practical, and not particularly interested in your calorie spreadsheet.",
+        "chinese": "奥地利菜。扎实、实在，而且对你的卡路里表格没什么兴趣。"
+      }
+    ],
+    "austria_dessert": [
+      {
+        "type": "家乡风味",
+        "english": "A proper Austrian dessert. Take your time; even you are allowed to sit down occasionally.",
+        "chinese": "正经的奥地利甜点。慢慢吃，偶尔坐下来休息一下也不是什么罪过。"
+      },
+      {
+        "type": "调侃",
+        "english": "Sweet, rich, and entirely unapologetic. Some traditions have their priorities straight.",
+        "chinese": "甜、浓郁，而且毫无歉意。有些传统倒是很清楚自己的优先事项。"
+      }
+    ],
+    "austria_snacks": [
+      {
+        "type": "家乡风味",
+        "english": "A small taste of Austria. Better than pretending a handful of coffee beans counts as breakfast.",
+        "chinese": "一点奥地利风味。总比假装一把咖啡豆能算早餐强。"
+      },
+      {
+        "type": "偶尔关心",
+        "english": "A snack will do for now. If you are actually hungry, get a proper meal later.",
+        "chinese": "现在先吃点小食也行。如果你是真的饿了，之后记得好好吃顿饭。"
+      }
+    ]
+  }
+}

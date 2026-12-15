@@ -1,0 +1,12 @@
+{
+  "id": "sebastian",
+  "full_name": "Sebastian Josef Krueger",
+  "nationality": "Austrian",
+  "age": 39,
+  "avatar": null,
+  "home_food_categories": [
+    "austria_main",
+    "austria_dessert",
+    "austria_snacks"
+  ]
+}

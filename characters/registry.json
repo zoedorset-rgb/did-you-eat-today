@@ -1,0 +1,17 @@
+{
+  "default_character": "sebastian",
+  "characters": [
+    {
+      "id": "sebastian",
+      "display_name": "Sebastian Josef Krueger",
+      "enabled": true,
+      "profile": "../characters/sebastian/profile.json",
+      "comments": "../characters/sebastian/comments.json",
+      "home_food_categories": [
+        "austria_main",
+        "austria_dessert",
+        "austria_snacks"
+      ]
+    }
+  ]
+}

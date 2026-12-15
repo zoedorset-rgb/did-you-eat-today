@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07140f">
+  <meta name="description" content="Did You Eat Today? — KRUEGER'S FOOD CORNER">
+  <title>Did You Eat Today? | KRUEGER'S FOOD CORNER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/main.css?v=1.2.0">
+</head>
+<body>
+  <div class="ambient ambient-left" aria-hidden="true"></div>
+  <div class="ambient ambient-right" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="masthead">
+      <div class="crest" aria-hidden="true"><span>♛</span><b>K</b><i>✦</i></div>
+      <div class="brand-copy">
+        <p class="eyebrow">A PRIVATE TABLE · EST. FOR THE HUNGRY</p>
+        <h1>Did You Eat Today?</h1>
+        <p class="brand-sub"><span></span> KRUEGER'S FOOD CORNER <span></span></p>
+      </div>
+      <div class="masthead-note">
+        <span class="note-kicker">THE HOUSE RULE</span>
+        <p>Eat well.<br>Stay in control.</p>
+        <small>— K.</small>
+      </div>
+    </header>
+
+    <section class="character-banner">
+      <div class="character-emblem" aria-hidden="true">K</div>
+      <div class="character-copy">
+        <p class="eyebrow">CURRENT CHARACTER</p>
+        <h2 id="characterName">Sebastian Josef Krueger</h2>
+        <p class="character-caption">YOUR TABLE. HIS CALL.</p>
+      </div>
+      <div class="character-rule" aria-hidden="true"><span>✦</span></div>
+    </section>
+
+    <div class="workspace">
+      <div class="main-column">
+        <section class="panel meal-panel">
+          <div class="section-head">
+            <span class="step">01</span>
+            <div><h2>选择用餐时间</h2><p>先选现在要吃哪一餐</p></div>
+            <span class="section-ornament" aria-hidden="true">✦</span>
+          </div>
+          <div id="mealButtons" class="meal-grid"></div>
+        </section>
+
+        <section class="panel category-panel">
+          <div class="section-head">
+            <span class="step">02</span>
+            <div><h2>选择食物类别</h2><p>也可以把选择权交给 Krueger</p></div>
+            <span class="section-ornament" aria-hidden="true">✦</span>
+          </div>
+          <div id="categoryButtons" class="category-grid"><p class="muted">请先选择用餐时间。</p></div>
+          <button id="kruegerPick" class="ghost wide krueger-pick" disabled>
+            <span class="button-crown" aria-hidden="true">♛</span>
+            让 Krueger 挑选吧
+            <small>LET KRUEGER DECIDE</small>
+          </button>
+        </section>
+
+        <section class="panel draw-panel">
+          <div class="section-head">
+            <span class="step">03</span>
+            <div><h2>命运菜单</h2><p>每次抽取独立进行，不保存历史</p></div>
+            <span class="section-ornament" aria-hidden="true">✦</span>
+          </div>
+          <div class="slot" aria-live="polite">
+            <span class="slot-label">✦ &nbsp; TONIGHT'S SELECTION &nbsp; ✦</span>
+            <div id="foodResult" class="food-result">等待抽取</div>
+            <div id="resultCategory" class="result-category">选择餐次与类别后开始</div>
+          </div>
+          <div class="draw-actions">
+            <button id="drawButton" class="primary wide" disabled>开始随机抽取</button>
+            <button id="redrawButton" class="ghost wide" disabled>再抽一次</button>
+          </div>
+          <p class="privacy-note"><span>♢</span> 不保存抽取记录 · 每次结果均为独立随机</p>
+        </section>
+      </div>
+
+      <aside class="side-column">
+        <section id="commentBox" class="comment-box">
+          <div class="comment-heading"><span class="comment-icon" aria-hidden="true">✧</span><span>KRUEGER'S COMMENT</span></div>
+          <div class="comment-divider"><i>◆</i></div>
+          <p id="commentText"><span class="comment-placeholder">选好食物，听听 Krueger 怎么评价。</span></p>
+          <div class="signature" aria-hidden="true">S. Krueger</div>
+          <span class="comment-watermark" aria-hidden="true">K</span>
+        </section>
+
+        <section class="house-note">
+          <p class="eyebrow">A NOTE FROM THE HOUSE</p>
+          <p class="house-quote">Good food.<br>Clear mind.</p>
+          <div class="note-divider"></div>
+          <ul>
+            <li>16 个食物分类</li>
+            <li>中英双语专属评论</li>
+            <li>允许重新抽取</li>
+            <li>不保存历史记录</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="site-footer">
+      <span class="footer-mark">♛ K ♛</span>
+      <span>KRUEGER'S FOOD CORNER</span>
+      <i>·</i>
+      <span>INDEPENDENT MINI GAME</span>
+      <i>·</i>
+      <span>NO DRAW HISTORY</span>
+    </footer>
+  </main>
+  <script src="js/app.js?v=1.1.0"></script>
+</body>
+</html>

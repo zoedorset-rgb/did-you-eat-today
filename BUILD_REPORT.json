@@ -1,0 +1,24 @@
+{
+  "app": "Did You Eat Today?",
+  "release": "V1.2.0",
+  "theme": "A — Emerald Gold Hall × Burgundy Wine Cellar",
+  "source_base": "V1.1 uploaded source package",
+  "preserved": {
+    "foods": 764,
+    "categories": 16,
+    "sebastian_bilingual_comments": 32,
+    "draw_history": false
+  },
+  "changed_files": [
+    "index.html",
+    "css/main.css",
+    "assets/restaurant-atmosphere.svg",
+    "README.md",
+    "updates/update_manifest.json",
+    "BUILD_REPORT.json"
+  ],
+  "notes": [
+    "No portrait image was fabricated.",
+    "Existing JavaScript IDs and data paths are preserved."
+  ]
+}
