@@ -1,0 +1,199 @@
+{
+  "version": "1.3.0",
+  "source_document": "【今天吃什么】文案1.3.xls",
+  "language_format": "English original followed by Chinese translation",
+  "category_comments": {
+    "cn_breakfast": {
+      "english": "Let me see. Can't just be something that casually fills you up.",
+      "chinese": "让我看看，不能只是让你随便填饱肚子。"
+    },
+    "global_breakfast": {
+      "english": "Pick whichever keeps you full until noon.",
+      "chinese": "哪个能让你撑到中午，就选哪个。"
+    },
+    "cn_staple": {
+      "english": "If you ask me, you should be recommending to me. I prefer your taste.",
+      "chinese": "要我说，该你向我推荐才对。我更喜欢你的口味。"
+    },
+    "global_staple": {
+      "english": "Gotta have enough calories. Can't have you getting dizzy halfway through.",
+      "chinese": "热量得够，才不会半路头晕。"
+    },
+    "cn_meat": {
+      "english": "Oh. Big fish, big meat.",
+      "chinese": "哦，大鱼大肉。"
+    },
+    "cn_veg": {
+      "english": "I'm probably a carnivore.",
+      "chinese": "我大概是肉食动物。"
+    },
+    "cn_soup": {
+      "english": "Very savory. And dangerous. I might never be able to accept canned soup again.",
+      "chinese": "很鲜美，也很危险。我可能再也无法接受汤罐了。"
+    },
+    "cn_cold": {
+      "english": "A pretty cold choice, sweetyheart. But I don't recommend it in winter—you'll shiver.",
+      "chinese": "很冷酷的选择，sweetyheart。但不建议冬天吃，你会打寒颤。"
+    },
+    "cn_late": {
+      "english": "Gotta choose carefully. At least it shouldn't upset your stomach, little mouse.",
+      "chinese": "得挑仔细，至少不能让你胃难受。小老鼠。"
+    },
+    "salad": {
+      "english": "Hm. The dressing is really good.",
+      "chinese": "嗯，沙拉酱很好吃。"
+    },
+    "sides": {
+      "english": "You sure this is all you're having?",
+      "chinese": "确定只吃这个吗？"
+    },
+    "cn_dessert": {
+      "english": "Ungewohnt. Aber ich verstehe, warum du sie magst.",
+      "chinese": "不习惯。但我明白你为什么喜欢。"
+    },
+    "global_dessert": {
+      "english": "Süßes ist nicht mein Ding. Dir zuliebe esse ich ein bisschen.",
+      "chinese": "甜点不是我的菜，陪你吃一点还行。"
+    },
+    "austria_main": {
+      "english": "Gut. Kommt drauf an, wer kocht.",
+      "chinese": "不错。得看谁做。"
+    },
+    "austria_dessert": {
+      "english": "Gut, ich kenne sie schon. Nichts, was mich überrascht.",
+      "chinese": "不错，我早就认识它们了。没什么能让我意外。"
+    },
+    "austria_snacks": {
+      "english": "Gutes Essen, nichts Besonderes. Aber der Schnaps macht es wett.",
+      "chinese": "吃的还行，没什么特别。但烈酒能补回来。"
+    }
+  },
+  "dish_comments": {
+    "奥地利类": {
+      "original": {
+        "english": "评价",
+        "chinese": ""
+      },
+      "replacement": {
+        "english": "补充/替换",
+        "chinese": ""
+      }
+    },
+    "维也纳炸肉排（Wiener Schnitzel）": {
+      "original": {
+        "english": "Gut. Aber zu viel Panade.",
+        "chinese": "不错。但裹粉太多了。"
+      },
+      "replacement": {
+        "english": "",
+        "chinese": "”Gut. Kommt drauf an, wer kocht. Zu viel Panade geht nicht.“\n不错。但得看谁做。裹粉太厚就不行。"
+      }
+    },
+    "清炖牛肉（Tafelspitz）": {
+      "original": {
+        "english": "Die Brühe ist klar. Das ist der Punkt.",
+        "chinese": "汤是清的。这才是关键。"
+      },
+      "replacement": {
+        "english": " Die Brühe muss klar sein. Das Fleisch zart, aber nicht zerfallend. Da sieht man das Können. ",
+        "chinese": "汤要清。肉要烂而不散。这个才见功夫。"
+      }
+    },
+    "奶酪面疙瘩（Käsespätzle）": {
+      "original": {
+        "english": "Zu schwer. Im Winter okay, aber danach muss man sich bewegen.",
+        "chinese": "太顶了。冬天吃还行，吃完得动一动。"
+      },
+      "replacement": null
+    },
+    "蒂罗尔土豆煎锅（Tiroler Gröstl）": {
+      "original": {
+        "english": "Das ist gut. Solide, macht satt, kein Schnickschnack.",
+        "chinese": "这个好。扎实，能吃饱，不花哨。"
+      },
+      "replacement": null
+    },
+    "维也纳红椒炖牛肉（Wiener Gulasch）": {
+      "original": {
+        "english": "Muss lange genug geschmort sein. Das Paprikapulver muss duften, nicht nur scharf sein.",
+        "chinese": "炖得够烂才行。红椒粉要香，不能只有辣。"
+      },
+      "replacement": null
+    },
+    "萨赫蛋糕（Sachertorte）": {
+      "original": {
+        "english": "Die Marmelade rettet es.",
+        "chinese": "果酱救了它。"
+      },
+      "replacement": {
+        "english": "Zu sü?.",
+        "chinese": "太甜了。"
+      }
+    },
+    "苹果卷（Apfelstrudel）": {
+      "original": {
+        "english": "Das geht. Äpfel ruhig etwas saurer. Mit Sahne lieber nicht.",
+        "chinese": "这个还行。苹果酸一点更好。配奶油就算了。"
+      },
+      "replacement": null
+    },
+    "皇帝煎饼（Kaiserschmarrn）": {
+      "original": {
+        "english": " Zu viel Puderzucker. Das Zwetschkenröster geht. ",
+        "chinese": "糖粉太多了。李子酱还行。"
+      },
+      "replacement": null
+    },
+    "杏仁 marzipan 团子（Marzipanknödel）": {
+      "original": {
+        "english": "Zu schwer. Einer reicht. ",
+        "chinese": "太腻了。一个就够。"
+      },
+      "replacement": null
+    },
+    "维也纳奶酪香肠（Käsekrainer）": {
+      "original": {
+        "english": "Solide. Aber Vorsicht, heiß.",
+        "chinese": "扎实。但小心，烫。"
+      },
+      "replacement": {
+        "english": "Gut. Hei?.",
+        "chinese": "不错。热的。"
+      }
+    },
+    "维也纳咖啡（Wiener Melange）": {
+      "original": {
+        "english": "Zu viel Milch. Schwarzer ist besser.",
+        "chinese": "奶太多。黑的更好。"
+      },
+      "replacement": {
+        "english": "Das geht. Weil es stark genug ist.",
+        "chinese": "这个还行。因为够浓。"
+      }
+    },
+    "新酒（Sturm）": {
+      "original": {
+        "english": "Süß, aber gefährlich leicht.",
+        "chinese": "甜，但顺口得危险。"
+      },
+      "replacement": {
+        "english": "Nicht schlecht. Besser als gedacht.",
+        "chinese": "不错。比想象中好。"
+      }
+    }
+  },
+  "image_policy": "每道菜预留 image 字段；未提供图片时显示统一占位视觉。",
+  "comment_policy": "优先使用菜品专属评价；没有专属评价时回退到对应类别评价或通用评价。",
+  "german_repairs": {
+    "K?sesp?tzle": "Käsespätzle",
+    "Tiroler Gr?stl": "Tiroler Gröstl",
+    "Sü?": "Süß",
+    "?pfel": "Äpfel",
+    "Zwetschkenr?ster": "Zwetschkenröster",
+    "Marzipankn?del": "Marzipanknödel",
+    "K?sekrainer": "Käsekrainer",
+    "hei?": "heiß",
+    "gef?hrlich": "gefährlich",
+    "K?nnen": "Können"
+  }
+}
