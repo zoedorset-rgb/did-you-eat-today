@@ -1,17 +1,23 @@
 {
-  "version": "1.3.0",
-  "app": "Did You Eat Today?",
+  "version": "1.3.0-final",
   "base": "V1.2.0",
-  "release_name": "V1.3 Two-page Dining Flow",
-  "changes": [
-    "Two-page selection/result flow",
-    "Return to previous selection",
-    "Redraw while preserving selection",
-    "Krueger pick redraws across meal-eligible categories",
-    "Imported 16 category reviews from the user's spreadsheet",
-    "Imported Austrian dish reviews and replacement variants",
-    "Per-food image slots with placeholder fallback",
-    "Preserved 764 foods, 16 categories, and no-history behavior",
-    "Repaired known German diacritics"
+  "release_name": "Two-page Dining Flow + Dish Reviews and Images",
+  "preserved": [
+    "764 foods",
+    "16 categories",
+    "V1.2 legacy random category comments",
+    "no draw history"
+  ],
+  "features": [
+    "Page 1: meal and category selection",
+    "Page 1: new 16 category comments",
+    "Page 2: compact selection summary",
+    "Page 2: dish draw, image, and Krueger comment",
+    "Back to previous selection",
+    "Redraw without leaving page",
+    "Krueger chooses category and dish automatically",
+    "Dish-specific comments randomly rotate between L and P column texts",
+    "Foods without dish-specific comments use V1.2 legacy random category comments",
+    "T-column image URLs mapped to matching Austrian dishes"
   ]
 }

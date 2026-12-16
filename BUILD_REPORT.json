@@ -1,15 +1,14 @@
 {
-  "app": "Did You Eat Today?",
-  "release": "V1.3.0",
+  "release": "1.3.0-final",
   "base": "V1.2.0",
   "foods": 764,
   "categories": 16,
-  "category_comments_imported": 16,
-  "dish_comments_imported": 13,
+  "new_category_reviews": 16,
+  "dish_review_foods": 12,
+  "image_urls": 12,
+  "legacy_comments_preserved": true,
   "draw_history": false,
-  "image_slots": "per food; placeholder fallback",
-  "notes": [
-    "No character portrait fabricated.",
-    "Known German diacritics repaired."
-  ]
+  "syntax_check": "passed (node --check)",
+  "package_check": "passed",
+  "image_url_reachability": "URLs extracted and mapped; live network verification unavailable in build environment"
 }

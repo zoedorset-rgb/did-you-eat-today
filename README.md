@@ -1,19 +1,16 @@
-# Did You Eat Today? — V1.3.0
-以 V1.2.0 为基础制作的完整版本。
+# Did You Eat Today? — V1.3.0 Final
 
-## 更新
-- 手机端两页切换：第一页选择餐次与类别；第二页展示命运菜单。
-- 第二页支持「再抽一次」和「返回上一级重新选择」。
-- Krueger 挑选模式再次抽取时，会在当前餐次允许的类别中重新选择。
-- 导入 V1.3 文案表中的16种大类评价、奥地利菜品评价及替换评价。
-- 每道菜预留图片字段；尚未提供图片时显示统一占位图。
-- 保留原有食物目录与不保存抽取历史的规则。
+Built on the user's V1.2 package. Preserves the original 764 foods, 16 categories, and V1.2 random category comment library.
 
-## 部署
-解压后，将 `did-you-eat-today-v1` 文件夹内的全部内容上传到 GitHub Pages 仓库根目录，保持目录结构。不要只上传 ZIP，也不要把外层文件夹再套一层。
+## V1.3 behavior
+- Page 1: choose meal and category; display the new category comment.
+- Page 2: show compact meal/category strip, draw a dish, show its image when a URL exists, and display Krueger's comment.
+- Dish-specific comments: randomly rotate between the original text in column L and the additional text in column P.
+- If a dish has no dish-specific comments, randomly select from the original V1.2 category comment pool.
+- Back to selection and redraw are supported.
+- "Let Krueger choose" chooses an eligible category and draws automatically.
+- No draw history is stored.
+- Image URLs from column T are attached to their corresponding Austrian dishes. Additional images can be added later in `data/v13_content.json` under `dish_images`, and the same URL should also be set on the corresponding food's `image` field in `data/food_catalog.json`.
 
-## 后续添加图片
-在 `data/food_catalog.json` 对应菜品对象中填写 `image` 路径，并将图片放入对应资源目录（建议新建 `assets/foods/`）。缺图时页面自动显示占位图。
-
-## 后续添加评价
-编辑 `data/v13_content.json` 中的 `category_comments` 或 `dish_comments`。菜品专属评价优先于分类评价。
+## Upload
+Upload the *contents* of `did-you-eat-today-v1` to the GitHub repository root, preserving folder structure.
