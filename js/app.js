@@ -66,7 +66,7 @@ function drawNext(){
   $('selectedCategoryLabel').textContent=kruegerMode?'Krueger 挑选':(category?.name||'');
   $('dishComment').innerHTML=renderDishComment(food,category?.id);
 }
-function placeholder(){return '<div class="image-placeholder"><span>♜</span><small>THE CHEF\\'S SELECTION</small><em>菜品图片待补充</em></div>';}
+function placeholder(){return '<div class="image-placeholder"><span>♜</span><small>THE CHEF\'S SELECTION</small><em>菜品图片待补充</em></div>';}
 function renderDishComment(food,catId){
   const key=food.comment_key, dish=key?content.dish_comments[key]:null;
   if(dish){
